@@ -9,8 +9,7 @@
 # 兼容：中文系统（GBK / CP936）与英文系统（UTF-8）双编码环境
 # ------------------------------------------------------------
 # 作者：万能程序员
-# 微信：1837620622（传康Kk）
-# 邮箱：2040168455@qq.com
+# 邮箱：chuankangkk1@gmail.com
 # ============================================================
 
 # ============================================================
@@ -640,8 +639,7 @@ function Show-Summary {
     Write-Host "$script:BackupBase"
     Write-Host ""
     Write-Host "作者：万能程序员" -ForegroundColor White
-    Write-Host "  微信：1837620622（传康Kk）"
-    Write-Host "  邮箱：2040168455@qq.com"
+    Write-Host "  邮箱：chuankangkk1@gmail.com"
     Write-Host ""
 }
 
