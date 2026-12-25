@@ -295,5 +295,4 @@ This project is licensed under the [MIT License](./LICENSE).
 | Item | Info |
 | :--- | :--- |
 | Nickname | 万能程序员 (Universal Programmer) |
-| WeChat | 1837620622 (传康Kk) |
-| Email | 2040168455@qq.com |
+| Email | chuankangkk1@gmail.com |

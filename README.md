@@ -330,6 +330,5 @@ Chrome 的 Local State 与 Preferences 是深度嵌套 JSON。PowerShell 的 `Co
 | 项 | 信息 |
 | :--- | :--- |
 | 昵称 | 万能程序员 |
-| 微信 | 1837620622（传康Kk） |
-| 邮箱 | 2040168455@qq.com |
+| 邮箱 | chuankangkk1@gmail.com |
 | 平台 | 咸鱼、Bilibili 同名 |
